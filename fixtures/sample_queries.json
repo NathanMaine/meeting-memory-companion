@@ -1,0 +1,38 @@
+[
+  {
+    "meeting_id": "2025-01-08-arch-sync",
+    "question": "Who is responsible for the queue configuration spike?",
+    "expected_answer_contains": "Alice",
+    "expected_outcome": "answered"
+  },
+  {
+    "meeting_id": "2025-01-08-arch-sync",
+    "question": "What did we decide about the message queue?",
+    "expected_answer_contains": "managed message queue",
+    "expected_outcome": "answered"
+  },
+  {
+    "meeting_id": "2025-01-08-arch-sync",
+    "question": "Who owns the rollout plan?",
+    "expected_answer_contains": "Bob",
+    "expected_outcome": "answered"
+  },
+  {
+    "meeting_id": "2025-01-08-arch-sync",
+    "question": "What is the due date for the monitoring dashboard update?",
+    "expected_answer_contains": "2025-01-22",
+    "expected_outcome": "answered"
+  },
+  {
+    "meeting_id": "2025-01-08-arch-sync",
+    "question": "Who attended the meeting?",
+    "expected_answer_contains": "Alice",
+    "expected_outcome": "answered"
+  },
+  {
+    "meeting_id": "2025-01-08-arch-sync",
+    "question": "What was discussed about the budget?",
+    "expected_answer_contains": "no answer found",
+    "expected_outcome": "no_answer_found"
+  }
+]

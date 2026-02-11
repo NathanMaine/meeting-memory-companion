@@ -1,0 +1,36 @@
+Architecture Sync -- Notifications Service
+Date: 2025-01-08
+
+Attendees: Alice, Bob, Carlos
+
+## Queue Selection
+
+We discussed options for outbound notifications. After comparing managed queues
+vs self-hosted brokers, the team agreed on a managed solution.
+
+Decision: We will use a managed message queue for outbound notifications.
+
+Bob raised concerns about retry semantics. Alice volunteered to investigate.
+
+Action: @Alice -- Prepare a spike on queue configuration and retries, due by 2025-01-15.
+
+## Monitoring and Metrics
+
+Carlos presented a draft dashboard for queue health. The team liked the approach
+but wanted latency percentiles added.
+
+Decision: Operational dashboards must include p95 and p99 latency metrics.
+
+Action: @Carlos -- Add latency percentile panels to the monitoring dashboard, due by 2025-01-22.
+
+## Deployment Strategy
+
+Bob proposed a phased rollout: staging first, then canary, then full production.
+
+Decision: Notifications service will follow a phased rollout (staging, canary, production).
+
+Action: @Bob -- Draft the phased rollout plan and share with the team, due by 2025-01-17.
+
+## Wrap-up
+
+Next sync scheduled for 2025-01-15. Alice will share spike results by then.

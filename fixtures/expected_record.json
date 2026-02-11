@@ -1,0 +1,41 @@
+{
+  "meeting_id": "2025-01-08-arch-sync",
+  "title": "Architecture Sync -- Notifications Service",
+  "date": "2025-01-08",
+  "attendees": ["Alice", "Bob", "Carlos"],
+  "decisions": [
+    {
+      "id": "d1",
+      "summary": "We will use a managed message queue for outbound notifications."
+    },
+    {
+      "id": "d2",
+      "summary": "Operational dashboards must include p95 and p99 latency metrics."
+    },
+    {
+      "id": "d3",
+      "summary": "Notifications service will follow a phased rollout (staging, canary, production)."
+    }
+  ],
+  "actions": [
+    {
+      "id": "a1",
+      "summary": "Prepare a spike on queue configuration and retries",
+      "owner": "Alice",
+      "due_date": "2025-01-15"
+    },
+    {
+      "id": "a2",
+      "summary": "Add latency percentile panels to the monitoring dashboard",
+      "owner": "Carlos",
+      "due_date": "2025-01-22"
+    },
+    {
+      "id": "a3",
+      "summary": "Draft the phased rollout plan and share with the team",
+      "owner": "Bob",
+      "due_date": "2025-01-17"
+    }
+  ],
+  "topics": ["Queue Selection", "Monitoring and Metrics", "Deployment Strategy", "Wrap-up"]
+}
