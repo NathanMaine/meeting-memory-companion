@@ -11,6 +11,21 @@ The goal is to experiment with a helper that can:
 
 This is a personal R&D prototype, not a production-grade notes or transcription system.
 
+<!-- current-status:start -->
+## Current status
+
+Last update applied: 2026-12-27.
+
+**Changed in this update**
+
+- Updated `.gitignore`.
+
+**Checked**
+
+- On macOS: 35 tests pass.
+- `python -m src.cli --help` runs without errors.
+<!-- current-status:end -->
+
 ## Goals
 
 - Turn raw meeting text into a **compact, structured record**:
